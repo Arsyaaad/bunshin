@@ -1,0 +1,26 @@
+# --- Laravel / Backend --
+vendor/
+/bunshinlaravel/vendor/
+.env
+/bunshinlaravel/.env
+storage/*.key
+/public/storage
+/public/hot
+/storage/*.key
+/vendor
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+
+# --- React / Frontend ---
+node_modules/
+/bunshinreact/node_modules/
+.next/
+out/
+build/
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
